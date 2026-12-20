@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.session
+*.session-journal
+*.db
+*.db-journal
+.env
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
